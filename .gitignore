@@ -1,0 +1,8 @@
+# Local runtime state
+codex-proxy-env.backup.json
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

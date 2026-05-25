@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Proxy Env"
+  short_description: "Manage Codex proxy env variables."
+  default_prompt: "Use $codex-proxy-env to set or clear Codex proxy environment variables and verify WebSocket connectivity."
+
+policy:
+  allow_implicit_invocation: true
